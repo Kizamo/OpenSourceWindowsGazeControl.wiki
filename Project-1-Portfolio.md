@@ -8,9 +8,11 @@ When I began trying to call methods on key presses and not just change basic out
 All tasks I move past while working with OptiKey work in a similar way as the ones above, I struggle, I get mad that it doesn’t work, I research and dig through OptiKeys massive code base and eventually not only figure out how to do whatever I wanted to do but develop a deeper understanding of OptiKey and the foreign methods and data types it uses.
 My task with implementing a custom OptiKey keyboard as a Gaze Control toolbar is still not complete so I will be continuing with this into project 2. While it’s frustrating I am glad to be working with such a large piece of software. My experience with OptiKey has grown wildly but my experience in dealing with once dauntingly difficult to understand software in general I believe has grown even larger. I now believe that when given a fully-fledged program to work on in the future I will be able to cope much better from my time working with OptiKey.
  
+
 Evidence
 
 Xmal
+
 <controls:Key Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="1" Grid.RowSpan="1"
                       IconImage="{StaticResource Settings}"
                       SharedSizeGroup="KeyWithSymbol"
