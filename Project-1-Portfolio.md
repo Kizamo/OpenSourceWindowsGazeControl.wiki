@@ -39,12 +39,17 @@ Xmal
                       Value="{x:Static models:KeyValues.Keyboard}"/> 
 
 
+
 KeyValues
+
+
 public static readonly KeyValue MenuKeyboardKey = new KeyValue(FunctionKeys.MenuKeyboard);
 public static readonly KeyValue DoubleLeft = new KeyValue(FunctionKeys.DoubleLeftClick);
 
  
 Key Symbols
+
+
 <BitmapImage x:Key="DoubleLeftClick" UriSource="/Resources/Icons/SVG Source Files/Double-Click-icon.png"/>
     <BitmapImage x:Key="DragAndDrop" UriSource="/Resources/Icons/SVG Source Files/Drag-and-drop-icon.png"/>
     <BitmapImage x:Key="Keyboard" UriSource="/Resources/Icons/SVG Source Files/Keyboard-icon.png"/>
